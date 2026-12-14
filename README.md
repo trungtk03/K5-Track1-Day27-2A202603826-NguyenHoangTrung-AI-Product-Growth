@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Tỷ lệ giữ chân tuần 2 (W2 Retention), hiện 33% ở Đợt 3 (giảm từ 46% ở Đợt 1), đang màu XANH theo ngưỡng ≥ 25% đã commit — nhưng đường giữ chân Đợt 3 sau chiến dịch quảng cáo lớn đã rơi tự do xuống 13% ở W6 nên cần khóa ngay ở cổng học Ngày 30.
+- Luật chạy đầu tiên: Luật 3 ⏹ (O2), vì tổng chi phí AI phân bổ mỗi khách trả tiền trong Khối 2 lên tới 64.885đ/tháng ((610 × 28.000 + 9.000 × 2.500) ÷ 610), vượt xa ngưỡng đỏ > 39.000đ trong suốt tháng đầu với 610 khách trả tiền (≥ 200) và kéo thời gian hoàn vốn CAC (G2) lên 12,3 tháng.
+- Tôi sẽ KHÔNG: Không nới thêm hạn mức miễn phí để kéo lượt tải, và cấm giảm giá gói 99.000đ xuống thấp hơn để cố đẩy tỷ lệ chuyển đổi (vế KHÔNG THÌ của Luật 3 ⏹).
